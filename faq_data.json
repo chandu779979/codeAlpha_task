@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What is your return policy?",
+    "answer": "You can return any item within 30 days of purchase for a full refund, provided it is unused and in its original packaging."
+  },
+  {
+    "question": "How do I track my order?",
+    "answer": "Once your order ships, you will receive an email with a tracking number and a link to track your package in real time."
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept credit cards, debit cards, PayPal, and net banking for all orders."
+  },
+  {
+    "question": "How long does shipping take?",
+    "answer": "Standard shipping usually takes 5-7 business days, while express shipping takes 2-3 business days."
+  },
+  {
+    "question": "Do you ship internationally?",
+    "answer": "Yes, we ship to most countries worldwide. Shipping charges and delivery times vary by destination."
+  },
+  {
+    "question": "How can I cancel my order?",
+    "answer": "You can cancel your order within 24 hours of placing it by visiting the 'My Orders' section in your account and selecting cancel."
+  },
+  {
+    "question": "Do you offer customer support?",
+    "answer": "Yes, our customer support team is available 24/7 via email, live chat, and phone."
+  },
+  {
+    "question": "How do I reset my password?",
+    "answer": "Click on 'Forgot Password' on the login page and follow the instructions sent to your registered email address."
+  },
+  {
+    "question": "Can I change my shipping address after placing an order?",
+    "answer": "You can change your shipping address within 2 hours of placing the order by contacting customer support."
+  },
+  {
+    "question": "What should I do if I receive a damaged product?",
+    "answer": "Please contact our support team within 48 hours of delivery with photos of the damaged product to initiate a replacement or refund."
+  },
+  {
+    "question": "Do you offer discounts for bulk orders?",
+    "answer": "Yes, we offer special discounts on bulk orders. Please contact our sales team for a custom quote."
+  },
+  {
+    "question": "How do I create an account?",
+    "answer": "Click on the 'Sign Up' button on the top right corner of the website and fill in your details to create an account."
+  },
+  {
+    "question": "Is my personal information secure?",
+    "answer": "Yes, we use industry-standard encryption and security practices to protect your personal and payment information."
+  },
+  {
+    "question": "Can I exchange a product instead of returning it?",
+    "answer": "Yes, exchanges are allowed within 30 days of purchase, subject to product availability."
+  },
+  {
+    "question": "How do I contact customer service?",
+    "answer": "You can reach us via the contact form on our website, by email at support@example.com, or by calling our helpline."
+  },
+  {
+    "question": "Do you have a mobile app?",
+    "answer": "Yes, our mobile app is available for both Android and iOS and can be downloaded from the respective app stores."
+  },
+  {
+    "question": "What is the warranty period on products?",
+    "answer": "Most products come with a 1-year manufacturer warranty covering manufacturing defects."
+  },
+  {
+    "question": "Can I place an order without creating an account?",
+    "answer": "Yes, we offer a guest checkout option that allows you to place an order without creating an account."
+  }
+]
